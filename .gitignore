@@ -1,0 +1,19 @@
+# Data are downloaded from Zenodo, never committed
+data/Raw_Data/
+data/*.zip
+data/clinical_data.csv
+
+# Outputs (expected values live in results/expected/)
+results/*
+!results/expected/
+!results/expected/**
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

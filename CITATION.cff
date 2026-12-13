@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "LAHA-SHAP-XGB: side-aligned longitudinal EEG asymmetry and quantified fragility analyses"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/syaifulub/laha-shap-xgb"
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+    email: syaiful@ub.ac.id
+    affiliation: "Department of Mathematics, Faculty of Science, Technology, and Mathematics (FSTeM), Universitas Brawijaya, Indonesia"
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: "Department of Physics, Universitas Mulawarman, Indonesia"
+  - family-names: Jamaluddin
+    given-names: Ahmad Hakiim
+    affiliation: "Universiti Putra Malaysia"
+  - family-names: Ginka
+    given-names: Mochammad Ivan Abdillah Putra
+    affiliation: "Biomedical Engineering, Universitas Airlangga, Indonesia"
+  - family-names: Dani
+    given-names: Andrea Tri Rian
+    affiliation: "Department of Mathematics, Universitas Mulawarman, Indonesia"
+preferred-citation:
+  type: article
+  title: "Internal discrimination and fragility of lesion-aligned longitudinal EEG asymmetry for active versus sham post-stroke brain stimulation"
+  authors:
+    - family-names: Anam
+      given-names: Syaiful
+    - family-names: Zarkasi
+      given-names: Ahmad
+    - family-names: Jamaluddin
+      given-names: Ahmad Hakiim
+    - family-names: Ginka
+      given-names: Mochammad Ivan Abdillah Putra
+    - family-names: Dani
+      given-names: Andrea Tri Rian
+  journal: "Medical & Biological Engineering & Computing"
+  status: submitted
+  year: 2026
