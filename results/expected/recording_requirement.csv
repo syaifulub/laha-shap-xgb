@@ -1,0 +1,7 @@
+feature,target_reliability,epochs_per_session,minutes_per_session
+T7_T8_alpha_power_delta_AI,0.8,87,5.8
+T7_T8_alpha_power_delta_AI,0.9,197,13.1
+T7_T8_delta_power_delta_AI,0.8,86,5.8
+T7_T8_delta_power_delta_AI,0.9,194,13.0
+median of 40 descriptors,0.8,35,2.3
+median of 40 descriptors,0.9,78,5.2

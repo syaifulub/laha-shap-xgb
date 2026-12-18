@@ -1,0 +1,6 @@
+control,rcv_mean,rcv_sd,loso,top_pair,top_folds
+"Session B, second minus first half (recording order)",0.5076923076923077,0.08687480258081225,0.6293706293706294,O1_O2_alpha+T7_T8_gamma,17.0
+"Session B, random halves (10 draws)",0.4427972027972028,0.1256427987471704,,,
+"Session T, second minus first half (recording order)",0.426993006993007,0.10409230478583657,0.2867132867132867,F3_F4_beta+P3_P4_theta,13.0
+"Session T, random halves (10 draws)",0.4957342657342658,0.11251524421143967,,,
+Real B-to-T change (reference),0.8244755244755244,0.06342082918607359,0.9370629370629371,T7_T8_alpha+T7_T8_delta,24.0
